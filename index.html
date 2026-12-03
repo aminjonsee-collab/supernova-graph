@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Graf Metro — graf algoritmlari</title>
+<meta name="description" content="Olimpiadaga tayyorlanish uchun graf algoritmlari: batafsil darslar, Java va Python kodlari, qadamma-qadam vizualizator, savollar va masalalar banki.">
+<meta name="theme-color" content="#f2f4f1">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/app.css">
+<script>try{var t=JSON.parse(localStorage.getItem('gm.theme'));if(!t&&matchMedia('(prefers-color-scheme: dark)').matches)t='dark';if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Asosiy qismga o'tish</a>
+<header class="top">
+  <a class="brand" href="#/" aria-label="Graf Metro, bosh sahifa">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 22 L16 22 L27 11" fill="none" stroke="#dc3328" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 5 L16 27" fill="none" stroke="#0f68d4" stroke-width="4.5" stroke-linecap="round"/><circle cx="16" cy="22" r="5" fill="var(--card)" stroke="var(--ink)" stroke-width="2.6"/><circle cx="27" cy="11" r="3.2" fill="var(--card)" stroke="var(--ink)" stroke-width="2.4"/></svg>
+    <span>Graf Metro</span>
+  </a>
+  <nav class="nav" aria-label="Bo'limlar">
+    <a href="#/" data-route="home">Xarita</a>
+    <a href="#/darslar" data-route="darslar">Darslar</a>
+    <a href="#/viz" data-route="viz">Vizualizator</a>
+    <a href="#/masalalar" data-route="masalalar">Masalalar</a>
+    <a href="#/tanlash" data-route="tanlash">Qaysi algoritm?</a>
+    <a href="#/shablonlar" data-route="shablonlar">Shablonlar</a>
+    <a href="#/lugat" data-route="lugat">Lug'at</a>
+  </nav>
+  <div class="top-tools">
+    <button class="search-btn" type="button" id="searchBtn" aria-label="Qidirish"><span>Qidirish</span><kbd>Ctrl K</kbd></button>
+    <button class="icon-btn" type="button" id="themeBtn" aria-label="Mavzu"></button>
+  </div>
+</header>
+<main id="main" tabindex="-1"></main>
+<div class="search-ov" id="search" hidden role="dialog" aria-modal="true" aria-label="Qidiruv">
+  <div class="search-box">
+    <input type="search" placeholder="Mavzu, algoritm, masala yoki atama" aria-label="Qidiruv so'zi">
+    <ul class="search-res"></ul>
+  </div>
+</div>
+<noscript><p style="padding:20px">Graf Metro ishlashi uchun JavaScript yoqilgan bo'lishi kerak.</p></noscript>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/graph.js"></script>
+<script src="assets/js/algos.js"></script>
+<script src="assets/js/content.js"></script>
+<script src="assets/js/editor.js"></script>
+<script src="assets/js/viz.js"></script>
+<script src="assets/js/pages.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
